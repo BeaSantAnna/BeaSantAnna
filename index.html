@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CasaCerta Imóveis</title>
+    <meta
+      name="description"
+      content="Encontre apartamentos, casas e imóveis comerciais para comprar com a CasaCerta Imóveis."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar container">
+        <h1>CasaCerta</h1>
+        <ul>
+          <li><a href="#imoveis">Imóveis</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero-content container">
+        <p class="badge">+2.000 clientes atendidos</p>
+        <h2>Encontre o imóvel ideal para viver ou investir</h2>
+        <p>
+          Explore oportunidades em bairros valorizados com atendimento consultivo,
+          segurança jurídica e condições especiais de financiamento.
+        </p>
+        <a class="btn" href="#imoveis">Ver imóveis disponíveis</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="imoveis" class="container section">
+        <div class="section-header">
+          <h3>Imóveis em destaque</h3>
+          <label>
+            Filtrar por tipo:
+            <select id="filtro-tipo">
+              <option value="todos">Todos</option>
+              <option value="apartamento">Apartamento</option>
+              <option value="casa">Casa</option>
+              <option value="comercial">Comercial</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="lista-imoveis" class="cards"></div>
+      </section>
+
+      <section id="diferenciais" class="section section-muted">
+        <div class="container features">
+          <article>
+            <h4>Avaliação estratégica</h4>
+            <p>
+              Curadoria de imóveis com análise de valorização e potencial de
+              retorno para compradores e investidores.
+            </p>
+          </article>
+          <article>
+            <h4>Atendimento especializado</h4>
+            <p>
+              Corretores experientes para acompanhar todo o processo com
+              transparência e agilidade.
+            </p>
+          </article>
+          <article>
+            <h4>Suporte completo</h4>
+            <p>
+              Auxílio com documentação, financiamento e fechamento seguro da
+              negociação.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contato" class="container section contact">
+        <h3>Fale com um consultor</h3>
+        <form class="contact-form">
+          <label>
+            Nome
+            <input type="text" placeholder="Seu nome" required />
+          </label>
+          <label>
+            E-mail
+            <input type="email" placeholder="voce@email.com" required />
+          </label>
+          <label>
+            Mensagem
+            <textarea rows="4" placeholder="Quero mais informações..." required></textarea>
+          </label>
+          <button type="submit" class="btn">Enviar mensagem</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>© 2026 CasaCerta Imóveis. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
